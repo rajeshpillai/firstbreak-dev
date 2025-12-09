@@ -29,6 +29,9 @@ func main() {
 	// Auto Migration
 	database.DB.AutoMigrate(&models.User{}, &models.Company{}, &models.Job{}, &models.Application{})
 
+	// Seed Database
+	database.SeedData()
+
 	// Setup Routes
 	routes.Setup(app)
 
